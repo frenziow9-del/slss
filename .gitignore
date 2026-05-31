@@ -33,6 +33,12 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# uploads (user data, not source)
+/public/uploads/avatars/*
+!/public/uploads/avatars/.gitkeep
+/public/uploads/media/*
+!/public/uploads/media/.gitkeep
+
 # vercel
 .vercel
 
